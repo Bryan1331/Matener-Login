@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "509534852867",
+    "project_id": "lunes-11",
+    "storage_bucket": "lunes-11.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:509534852867:android:a60fc3b08c0c4ab2dcfb36",
+        "android_client_info": {
+          "package_name": "com.example.guardar_login"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "509534852867-1b3rfr02r3rsllohaghv940e9hbecrg8.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDCJz1-kNjT2z3X2lNGWSmzEPFk1Kf240I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "509534852867-1b3rfr02r3rsllohaghv940e9hbecrg8.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
